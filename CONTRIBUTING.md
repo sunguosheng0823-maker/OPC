@@ -1,6 +1,6 @@
 # 参与 OPC
 
-欢迎使用中文或英文提交 Issue 和 Pull Request。当前优先验证[首版案例](docs/example.md)。本仓库尚无运行时，示例 JSON 仅表达设计约定。
+欢迎使用中文或英文提交 Issue 和 Pull Request。当前优先验证[首版案例](docs/example.md)。浏览器端代码位于 app，模拟状态机位于 app/engine.js。使用 Node.js 22 或更新版本运行 `node --test tests/*.test.js`。示例 JSON 用于设计和对照测试，不会被网页自动加载。
 
 1. 从[路线图](ROADMAP.md)选择一个问题，说明老板要交付什么、为什么现有方案不能满足需求。
 2. 从最新 main 建立分支，单次修改聚焦一个问题。修改工作流程时同时更新验收案例和相关链接。

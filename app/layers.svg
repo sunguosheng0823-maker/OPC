@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 246" fill="none">
+<defs>
+ <linearGradient id="side"><stop stop-color="#9484ff"/><stop offset=".48" stop-color="#5744de"/><stop offset=".51" stop-color="#3524b3"/><stop offset="1" stop-color="#7865fb"/></linearGradient>
+ <linearGradient id="top" x2=".7" y2="1"><stop stop-color="#c6c0ff"/><stop offset="1" stop-color="#674ff6"/></linearGradient>
+ <linearGradient id="glass" x2=".6" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#bcb7ff" stop-opacity=".76"/></linearGradient>
+ <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".85" fill="#8174d6" opacity=".34"/></pattern>
+ <filter id="blur" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="10"/></filter>
+ <path id="tile" d="M-90 -6 -10 -48Q0 -53 10 -48L90 -6Q102 0 90 6L10 48Q0 53 -10 48L-90 6Q-102 0 -90 -6Z"/>
+ <path id="edge" d="M-96 0V13Q-96 16 -90 19L-10 61Q0 66 10 61L90 19Q96 16 96 13V0L0 47Z"/>
+ <g id="box"><path d="M-14 0 0 7 14 0V16L0 23 -14 16Z" fill="url(#side)"/><path d="M-14 0 0 -7 14 0 0 7Z" fill="#bbb1ff"/></g>
+</defs>
+<path fill="url(#dots)" d="M0 0H420V246H0Z"/>
+<g stroke="#9586ff" stroke-width="1.1" stroke-dasharray="4 4">
+<path d="M4 201 347 21M60 32 408 213M368 57V132L183 229M56 149 170 209 406 86M86 64V130L255 218"/>
+</g>
+<g transform="translate(215 149)">
+<use href="#tile" y="29" fill="#6956dc" opacity=".32" filter="url(#blur)"/>
+<use href="#edge" fill="url(#side)"/><use href="#tile" fill="url(#top)" stroke="white"/>
+<path d="M-80 17 -66 24M-61 27 -54 31" stroke="#dedaff" stroke-width="2.4" stroke-linecap="round"/>
+<use href="#edge" y="-39" fill="#9487ff" opacity=".6"/>
+<use href="#tile" y="-39" fill="url(#glass)" stroke="white" stroke-width="2"/>
+<use href="#edge" y="-78" fill="url(#side)"/><use href="#tile" y="-78" fill="url(#top)" stroke="white" stroke-width="1.5"/>
+<g transform="translate(0 -78) scale(1 .52) rotate(45)" fill="white">
+<rect x="-26" y="-26" width="23" height="23" rx="5"/><rect x="3" y="-26" width="23" height="23" rx="5"/><rect x="-26" y="3" width="23" height="23" rx="5"/><rect x="3" y="3" width="23" height="23" rx="5"/>
+</g></g>
+<use href="#box" x="86" y="54"/><use href="#box" x="368" y="48"/>
+<use href="#box" transform="translate(330 175) scale(.7)"/>
+<use href="#box" transform="translate(56 139) scale(.65)"/>
+<g fill="#7c65f6" stroke="#fff" stroke-width="2"><circle cx="368" cy="132" r="4"/><circle cx="86" cy="130" r="4"/><circle cx="170" cy="209" r="4"/></g>
+</svg>

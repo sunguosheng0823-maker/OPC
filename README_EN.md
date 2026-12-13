@@ -4,7 +4,7 @@
 
 Describe a deliverable, set a budget and decide what counts as done. OPC proposes a temporary AI team for that project. Each role gets a job description, a limited workspace and a practical readiness check. Work starts once every required role is ready.
 
-**Design stage.** This repository contains a product specification, example templates and synthetic data. There is no runnable application or live model integration yet.
+**v0.1 · Local simulator.** Open `app/index.html` in a modern browser. Select 自动运行 to run the example, 查看交付报告 to inspect the report and 验收并解散 to approve. The Chinese interface uses deterministic roles, synthetic quotes and simulated costs. No API key or live model is required. Browser storage is local to the current origin. Run `node --test tests/*.test.js` with Node.js 22+ to check the engine.
 
 ## Follow a project
 
