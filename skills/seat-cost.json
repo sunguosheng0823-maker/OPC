@@ -1,0 +1,16 @@
+{
+  "id": "seat-cost",
+  "version": "0.1-draft",
+  "source": "OPC",
+  "license": "MIT",
+  "dependencies": [],
+  "network": false,
+  "description": "按月付含税基础价和超额席位单价计算，金额以人民币分计",
+  "formula": "base_fen + max(0, seats - included) * extra_fen",
+  "validation": "人数为正整数，其他数值为非负整数，缺字段或计价口径不一致则退回核对",
+  "tests": [
+    {"seats": 5, "base_fen": 36000, "included": 3, "extra_fen": 9000, "expected_fen": 54000},
+    {"seats": 2, "base_fen": 36000, "included": 3, "extra_fen": 9000, "expected_fen": 36000},
+    {"seats": 5, "base_fen": 36000, "included": 3, "expected_error": "missing_extra_fen"}
+  ]
+}

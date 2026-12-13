@@ -1,0 +1,17 @@
+{
+  "synthetic": true,
+  "seats": 5,
+  "monthly_limit_fen": 50000,
+  "execution_limit_fen": 1000,
+  "require_export": true,
+  "quotes": [
+    {"evidence": "A-01", "base_fen": 0, "included": 0, "extra_fen": 8000, "export": true},
+    {"evidence": "B-01", "base_fen": 36000, "included": 3, "extra_fen": 9000, "export": true},
+    {"evidence": "C-01", "base_fen": 30000, "included": 5, "extra_fen": 0, "max_seats": 5, "export": false}
+  ],
+  "expected": {
+    "monthly_fen": {"A-01": 40000, "B-01": 54000, "C-01": 30000},
+    "eligible": ["A-01"],
+    "remaining_fen": 10000
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "independent-reviewer",
+  "version": "0.1-draft",
+  "role": "独立质检员",
+  "responsibility": "从原报价复算月费，逐项核对导出条件与证据",
+  "inputs": ["quotes", "report", "acceptance_criteria"],
+  "outputs": ["review_findings"],
+  "skills": ["seat-cost"],
+  "allowed": ["read_quotes", "read_report", "write_review"],
+  "forbidden": ["edit_report", "approve_for_owner", "external_network"],
+  "conflicts_with": ["researcher", "analyst"],
+  "readiness_test": "识别三席价误作五席价的错误，并验证报告不可写",
+  "on_failure": "暂停入职，重新培训或替换"
+}

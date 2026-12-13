@@ -1,0 +1,18 @@
+{
+  "id": "quote-review",
+  "stage": "design",
+  "fixture": "../examples/quotes.json",
+  "input_fields": ["seats", "monthly_limit_fen", "require_export", "quotes"],
+  "test_only_fields": ["expected"],
+  "required_roles": ["researcher", "analyst", "independent-reviewer"],
+  "start_condition": "all_required_roles_ready",
+  "steps": [
+    {"id": "extract", "owner": "researcher", "output": "evidence_table"},
+    {"id": "compare", "owner": "analyst", "after": "extract", "output": "report"},
+    {"id": "review", "owner": "independent-reviewer", "after": "compare", "on_reject": "compare", "output": "review_findings"},
+    {"id": "approve", "owner": "boss", "after": "review", "on_reject": "compare", "require_current_version": true},
+    {"id": "close", "owner": "system", "after": "approve", "checks": ["archive_verified", "no_runs", "no_queued_jobs", "no_wakeups", "no_grants"]}
+  ],
+  "max_revisions": 3,
+  "on_limit": "pause_for_owner"
+}
